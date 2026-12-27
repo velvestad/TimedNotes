@@ -1,0 +1,9 @@
+{
+  "id": "timed-notes",
+  "name": "Timed Notes",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Create timestamped casework notes with daily and weekly indexes.",
+  "author": "Timed Notes",
+  "isDesktopOnly": false
+}
