@@ -1,15 +1,32 @@
 # Timed Notes
 
-Timed Notes is an Obsidian plugin for creating casework notes with daily and weekly navigation.
+An Obsidian plugin for creating timestamped casework notes and organizing them with daily and weekly indexes.
 
-## Use
+> **Private project:** Timed Notes is intended for private use and is not published as a public Obsidian plugin.
 
-Install the plugin in `.obsidian/plugins/timed-notes/` with `main.js` and `manifest.json`, then enable **Timed Notes** in Obsidian settings. Use the clock button in the file explorer sidebar, the clock icon in the ribbon, or the **Create timed note** command.
+The plugin and its documentation were created using AI.
 
-Notes are stored under `Notater/Uke NN/Ukedag DD.MM/`, for example `Notater/Uke 52/Lørdag 26.12/`. The day-folder name omits the year; the note itself and daily overview retain the full date. Note filenames use Windows-safe times such as `0930.md`, while daily index links display them as `09:30`. New notes start with editable `Navn`, `Firma`, and `Annet` properties, a Norwegian date/time callout, a `# NOTATNAVN` heading, and a `Notater` section. The daily `Daglige notater.md`, weekly `Ukentlig oversikt.md`, and root `Tidsnotater.md` indexes are maintained by the plugin. Existing `notes/Week NN` folders and English index filenames are renamed to their Norwegian equivalents when the next timed note is created. When another note is created on the same day, the previous note's filename is updated to include its ending time.
+## Installation
 
-## Development
+### 1. Build the plugin
 
-- `npm install`
-- `npm run dev` for a development build
-- `npm run build` for a production build and TypeScript check
+From the `TimedNotes` project folder, run:
+
+```sh
+npm install
+npm run build
+```
+
+### 2. Add it to your vault
+
+Copy `main.js` and `manifest.json` into:
+
+```text
+<your vault>/.obsidian/plugins/timed-notes/
+```
+
+Create the `timed-notes` folder if it does not already exist.
+
+### 3. Enable it in Obsidian
+
+Open **Settings → Community plugins** and enable **Timed Notes**.
